@@ -2,6 +2,9 @@
 
 A modern, responsive pharmaceutical company website designed to showcase Puramed's healthcare solutions, products, company vision, and contact information. The website focuses on clean UI design, accessibility, and an engaging user experience.
 
+## Demo
+https://zainaabg.github.io/Pharma-Company/
+
 ## 📌 Overview
 
 Puramed is a pharmaceutical website concept built to represent a trusted healthcare company committed to innovation, quality, and patient-focused solutions.
