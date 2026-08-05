@@ -1,5 +1,5 @@
 //-----------------About Img Slider ------
-console.log("NEW MAIN JS LOADED");
+
 const slider = document.querySelector(".slider");
 const slides = document.querySelectorAll(".slider img");
 
