@@ -695,94 +695,125 @@ html{
 scroll-behavior: smooth;
 }
 
-@media (max-width:1024px){
 
-.aboutusContent{
-    flex-direction:column;
+@media (max-width: 1024px) {
+    .aboutusContent {
+        flex-direction: column;
+    }
+
+    .container {
+        flex-wrap: wrap;
+    }
+
+    .slider-wrapper {
+        width: 100%;
+        max-width: 500px;
+    }
 }
 
-.container{
-    flex-wrap:wrap;
+
+@media (max-width: 900px) {
+    .contactSection {
+        flex-direction: column;
+    }
+
+    .aboutusContent {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .abouttext {
+        order: 2;
+    }
+
+    .slider-wrapper {
+        order: 1;
+    }
 }
 
-.slider-wrapper{
-    width:100%;
-    max-width:500px;
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        display: flex; 
+        flex-direction: column;
+        align-items: center;
+        gap: 20px; 
+    }
+
+    .navbar ul {
+        display: flex; 
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        gap: 15px; 
+    }
+
+  
+    .abouttext h2,
+    .vision h2,
+    .products h2,
+    .contact h2 {
+        font-size: 36px;
+    }
+
+    .abouttext p,
+    .products > p,
+    .vision > p {
+        font-size: 18px;
+    }
+
+   
+    .footer {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 50px; 
+    }
+
+    .footerSection {
+        flex: none; 
+        width: 100%; 
+        display: grid;
+        grid-template-columns: max-content; 
+        justify-content: center; 
+        row-gap: 15px; 
+    }
+
+    .footerSection h3 {
+        justify-self: center; 
+        margin-bottom: 5px; 
+    }
+
+    .footerSection p {
+        margin: 0; 
+    }
+
+    .footerNav {
+        align-items: center; 
+        justify-self: center; 
+    }
 }
 
-}
+@media (max-width: 480px) {
+    .abouttext h2,
+    .vision h2,
+    .products h2 {
+        font-size: 30px;
+    }
 
-@media (max-width:768px){
+    .card,
+    .cardfilt {
+        width: 100%;
+    }
 
-.navbar{
-    flex-direction:column;
-}
+    .contact-form {
+        padding: 25px;
+    }
 
-.navbar ul{
-    flex-wrap:wrap;
-    justify-content:center;
-}
-
-.abouttext h2,
-.vision h2,
-.products h2,
-.contact h2{
-    font-size:36px;
-}
-
-.abouttext p,
-.products>p,
-.vision>p{
-    font-size:18px;
-}
-
-}
-
-@media (max-width:480px){
-
-.abouttext h2,
-.vision h2,
-.products h2{
-    font-size:30px;
-}
-
-.card,
-.cardfilt{
-    width:100%;
-}
-
-.contact-form{
-    padding:25px;
-}
-
-.footer{
-    text-align:center;
-    justify-content:center;
-}
-
-}
-
-@media(max-width:900px){
-
-.contactSection{
-    flex-direction:column;
-}
-
-}
-
-@media(max-width:900px){
-
-.aboutusContent{
-    flex-direction:column;
-    text-align:center;
-}
-
-.abouttext{
-    order:2;
-}
-
-.slider-wrapper{
-    order:1;
-}
-
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+    }
 }
